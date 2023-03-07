@@ -59,3 +59,64 @@ MAC: 48 bits
 
 
 ![image](https://user-images.githubusercontent.com/113249152/223320641-fcab206d-814f-4f61-abe3-7ab23ae0754b.png)
+
+
+
+**Subnetting**
+
+To use the host's formula, let's first look at a simple example. Say you plan to use the IP address space 192.168.0.0. Currently, you have a small network subnet with 20 hosts. This network will grow to 300 hosts within the next year, however, and you plan to have multiple locations of a similar size in the future and need to enable them to communicate using this address space.
+
+With a single network subnet and only 20 hosts, the simplest thing to do would be to use 255.255.255.0 as your subnet mask. This would mean you would have 192.168.0.1 through 192.168.0.254 for your hosts. The address 192.168.0.0 is reserved as the network subnet identifier, and 192.168.0.255 is reserved for the network broadcast address.
+
+Step 2. Convert to binary
+Before you decide to use this subnet mask, however, let's apply the host's formula to it. To use the host's formula in this scenario, you take the subnet mask 255.255.255.0 and [convert it to binary](https://www.techtarget.com/searchnetworking/tip/Binary-to-decimal-conversion). This would give you: 111111111 11111111 11111111 00000000.
+
+As you can see, there are eight 0s in the subnet mask. To use this with the host's formula, you would calculate 28 - 2. This comes to 256 minus the 2 reserved addresses, or 254. So, with the subnet mask specified, you will get 254 usable hosts. This would suit your 20-user network now but won't support your future network expansion to 300 hosts.
+
+Step 3. Calculate the total number of hosts per subnet
+You should plan ahead and choose the best subnet mask the first time. This prevents you from having to go back later and change all the IP addresses on this network. Adding 1s to the subnet mask means you get fewer hosts per network subnet but more network subnets. If you remove 1s from the subnet mask, you get more hosts per network but fewer networks. The latter is what we need to do.
+
+To do this, let's take away one of the 1s to make our subnet mask:
+
+11111111 11111111 11111110 0000000
+
+In decimal number, or dotted quad representation, this is 255.255.254.0.
+
+This means you have nine 0s in the host portion of the subnet mask. To apply the host's formula with this subnet mask, we'd calculate 29 - 2. The number of usable host IP addresses is 512 minus 2, or 510. This would definitely suit a 20-user network now and future network and host expectations of 300 hosts.
+
+Considering that information, we know the most efficient subnet mask for the network is 255.255.254.0. The valid host address range for each subnet must be written as two ranges, due to the limitations of writing the addresses as dotted quads. The first IP subnet would be 192.168.0.1 through 192.168.0.255 and 192.168.1.0 through 192.168.1.254. Note that 192.168.0.0 identifies the subnet, and 192.168.1.255 is the network broadcast address.
+
+That is how you arrive at the total of 510 usable hosts.
+
+
+![image](https://user-images.githubusercontent.com/113249152/223462711-6d669f65-3dac-4307-b6e4-62c2841e7b8b.png)
+
+
+**Subnetting Calculator Snip**
+
+
+![image](https://user-images.githubusercontent.com/113249152/223463284-b7d848a5-89e5-4513-814e-58a0c91ff6da.png)
+
+
+**Subnetting Snip 2**
+
+
+![image](https://user-images.githubusercontent.com/113249152/223463546-c0966b68-0f94-4697-a7f9-08cfaf18f203.png)
+
+
+**LAST BIT OF RANDOM NET FACTS**
+
+arp is used to translate between ip and mac address
+
+host sends an arp request to all machines in its broadcast domain
+
+Subnet ID bits come from the HOST ID of a IP
+
+IF you want to create 5 subnets, 3 HOST ID bits will be needed
+
+NAT translates from one IP space to another
+
+
+
+
+
