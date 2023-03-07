@@ -54,3 +54,8 @@ The network layer provides the functional and procedural means of transferring v
 IPV4:32 bits
 IPV6:128 bits
 MAC: 48 bits
+
+** CIDR CONVERSION RATES**
+
+
+![image](https://user-images.githubusercontent.com/113249152/223320641-fcab206d-814f-4f61-abe3-7ab23ae0754b.png)
