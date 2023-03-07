@@ -1,5 +1,7 @@
-Welcome to the Kalvin-Zachhuber-Sp23
+Welcome to the Kalvin-Zachhuber-Sp23 Home Page
 Used for Net 150
 
-Tech Journals are on page two or [here](https://github.com/kalvin-zachhuber/Kalvin-Zachhuber-Sp23/wiki/Tech-Journals:-Last-Updated-3-6-2023)
+Midterm MindMap can be found on page two or [here](https://github.com/kalvin-zachhuber/Kalvin-Zachhuber-Sp23/wiki/Midterm-Mind-Map)
+
+Tech Journals are on page three or [here](https://github.com/kalvin-zachhuber/Kalvin-Zachhuber-Sp23/wiki/Tech-Journals:-Last-Updated-3-6-2023)
 
