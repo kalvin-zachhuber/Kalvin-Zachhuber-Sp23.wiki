@@ -50,12 +50,12 @@ The network layer provides the functional and procedural means of transferring v
 172.16.0.0/20
 
 
-** Length of Addresses**
+**Length of Addresses**
 IPV4:32 bits
 IPV6:128 bits
 MAC: 48 bits
 
-** CIDR CONVERSION RATES**
+**CIDR CONVERSION RATES**
 
 
 ![image](https://user-images.githubusercontent.com/113249152/223320641-fcab206d-814f-4f61-abe3-7ab23ae0754b.png)
