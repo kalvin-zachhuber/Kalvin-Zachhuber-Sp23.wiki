@@ -60,7 +60,7 @@ NET 150
 2-5-2023
 				Lab 3-1 Tech Journal 
 
-	In this lab, I used wireshark and the command prompt to look at the ARP cache when it is pinged by another computer or from a VM. arp -d was an interesting command that cleared the arp cache, -d is most likely a command that will be used often. The largest problem I ran into during this lab was when I attempted to ping a different computer’s VM’s ip from my computer, in which case all my ping packets were lost. This was resolved by pinging the actual computers IP address. 
+In this lab, I used wireshark and the command prompt to look at the ARP cache when it is pinged by another computer or from a VM. arp -d was an interesting command that cleared the arp cache, -d is most likely a command that will be used often. The largest problem I ran into during this lab was when I attempted to ping a different computer’s VM’s ip from my computer, in which case all my ping packets were lost. This was resolved by pinging the actual computers IP address. 
 
 Make sure to document among other things, how to dump your arp cache in linux (see videos from module 2) in linux.  Make sure to reflect on this exercise as well.
 
@@ -92,7 +92,7 @@ Professor Ginter
 NET 150 
 2-14-2023 
 			Tech Journal 
-	In this lab, we used an imported packet tracer file and then went into the set PC’s, applied IP’s, gateway addresses, subnet masks, and looked at source and destination mac addresses through the simulation option. There were no particular commands I found new / useful. The ping command was used however. 
+In this lab, we used an imported packet tracer file and then went into the set PC’s, applied IP’s, gateway addresses, subnet masks, and looked at source and destination mac addresses through the simulation option. There were no particular commands I found new / useful. The ping command was used however. 
 How do you set the gateway address on a workstation in Packet Tracer?
 You click on the pc / switch you are setting the gateway address for, config, set the gateway to be static, and then input the gateway. 
 How do you set the IP and subnet mask on different interfaces of a multilayer switch?
@@ -111,7 +111,7 @@ Net 150
 2-14-2023 
 				Tech Journal 4-3 
 
-	In this lab, we again used packet tracer, however using a switch, router, and server as well as a laptop. We pinged the server from the laptop as well as looked at the details of the actual ping. Most of the commands were commands we have already used, and navigating through the IP setup for the server and things was similar to what we had done in 4-1 and 4-2. I did not run into any complications. 
+In this lab, we again used packet tracer, however using a switch, router, and server as well as a laptop. We pinged the server from the laptop as well as looked at the details of the actual ping. Most of the commands were commands we have already used, and navigating through the IP setup for the server and things was similar to what we had done in 4-1 and 4-2. I did not run into any complications. 
  Document the use of "Simulation Mode"
 Simulation mode was used in step two to analyze the source and destination mac address of the input from the laptops web browser. 
 Document how to save configurations on routers
@@ -139,6 +139,5 @@ Kalvin Zachhuber
 Professor Ginter 
 Net 150 
 2-28-2023 
-				Lab 6-2 Tech Journal
-(These will be on github after this week, I am just overwhelmed currently) 
+				Lab 6-2 Tech Journal 
 In this lab we used packet tracer to assemble a triple network system representing the networks in Joyce, skiff, and foster hall. Each network was connected to two PC’s and were able to ping / connect to any PC on any network. I had difficulty understanding how bit size varied for the different  gateways, but understood it after a brief explanation. Each bit increases the max number by 32. RIP was minorly confusing, as it is slightly just computer magic working rather than manual input. After inputting 192.168.0.0, the networks recognized the different gateways and things of that sort. Serial connections made sense as the part was needed for the connections necessary. 
