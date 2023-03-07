@@ -1,7 +1,6 @@
 Tech Journals: Last Updated 3/6/2023
 
 
-
 [Tech Journal #1]
 
 Kalvin Zachhuber Mr. Ginter Net 150 1-20-2023 Tech Journal Lab 1
