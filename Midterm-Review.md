@@ -130,42 +130,6 @@ Network ID Based on Classes
 ![image](https://user-images.githubusercontent.com/113249152/223471876-4af15e75-9236-4076-bbe2-fdbd04e79b0b.png)
 
 
-`<html>
-<head>
-	<title>IPv4 Subnet Mask Converter</title>
-	<script>
-		function convertToSubnetMask() {
-			// Get the user's input
-			var ipAddress = document.getElementById("ip-address").value;
-			
-			// Convert the IP address to a subnet mask
-			var subnetMask = "";
-			var octets = ipAddress.split(".");
-			for (var i = 0; i < octets.length; i++) {
-				var binaryOctet = parseInt(octets[i], 10).toString(2);
-				subnetMask += ("00000000" + binaryOctet).slice(-8);
-			}
-			subnetMask = subnetMask.replace(/0+$/g, "");
-			subnetMask = subnetMask.replace(/1/g, "255");
-			subnetMask = subnetMask.match(/.{1,8}/g).join(".");
-			
-			// Display the subnet mask to the user
-			document.getElementById("subnet-mask").innerHTML = subnetMask;
-		}
-	</script>
-</head>
-<body>
-	<h1>IPv4 Subnet Mask Converter</h1>
-	<form>
-		<label for="ip-address">Enter an IPv4 address:</label>
-		<input type="text" id="ip-address" name="ip-address"><br><br>
-		<input type="button" value="Convert" onclick="convertToSubnetMask()"><br><br>
-		<label for="subnet-mask">Subnet Mask:</label>
-		<span id="subnet-mask"></span>
-	</form>
-</body>
-</html>`
-
 
 
 
