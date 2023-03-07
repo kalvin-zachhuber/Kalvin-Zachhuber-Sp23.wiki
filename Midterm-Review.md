@@ -116,6 +116,20 @@ IF you want to create 5 subnets, 3 HOST ID bits will be needed
 
 NAT translates from one IP space to another
 
+Host ID is the unique bit at the end of an IP, for example: 192.168.1.4, 192.168.1.5,192.168.1.6 ||The host ID would be .4,.5,.6 as they indentify the unique device. 
+
+**Host ID and Network ID**
+
+Classes
+
+![image](https://user-images.githubusercontent.com/113249152/223471706-b066d8b0-ecd0-48bc-87d6-7d2e4d90eb77.png)
+
+
+Network ID Based on Classes
+
+![image](https://user-images.githubusercontent.com/113249152/223471876-4af15e75-9236-4076-bbe2-fdbd04e79b0b.png)
+
+
 
 
 
