@@ -130,6 +130,22 @@ Network ID Based on Classes
 ![image](https://user-images.githubusercontent.com/113249152/223471876-4af15e75-9236-4076-bbe2-fdbd04e79b0b.png)
 
 
+**Setting Up A Lan**
+
+LAN EXAMPLE FROM LAB 7.1
+
+
+![image](https://user-images.githubusercontent.com/113249152/223484248-7740c594-0299-4927-8fcc-3bcc91734da4.png)
+
+
+Router to switch to PC's
+
+Router IP for GIG is Default Gateway for PC's connected to that network, the gateway is the first possible usable IP 
+ex: if network is 192.168.0.0, default gateway and GIG/0/0 would be 192.168.0.1
+
+hooker all up basically 
+
+
 
 
 
