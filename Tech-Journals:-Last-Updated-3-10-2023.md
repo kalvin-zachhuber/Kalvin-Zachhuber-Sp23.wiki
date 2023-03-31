@@ -1,4 +1,4 @@
-Tech Journals: Last Updated 3/6/2023
+Tech Journals: Last Updated 3/31/2023
 
 
 [Tech Journal #1]
@@ -78,3 +78,9 @@ In this lab we used packet tracer to assemble a triple network system representi
 Kalvin Zachhuber Professor Ginter Net 150 3-10-2023 Lab 7.1 Tech Journal 
 
 In this lab we again used packet tracer to simulate a network. This lab focused on connecting two routers cross continentally and connect all of the companies divisions. This lab focused on subnetting as well as for me learning RIP. This lab gave me trouble originally in getting the divisions cross continentally to be able to ping each other, my mistake was using the wrong networks for both routers, causing them to not be able to support the divisions they were hosting. Making the subnetting table prior to actually building it in packet tracer was very helpful for me and allowed me to get a better understanding of the topic as a whole. I was interested in the addition of a printer and a server.
+
+[Tech Journal #10.1]
+
+Kalvin Zachhuber Professor Ginter Net 150 3-31-2023 Lab 10.1 Tech Journal 
+
+In this lab we used packet tracer and a given packet tracer file to use rip v2 routing. I used the following commands to do the following things: router rip: allowed me to configure the rip area of things, version 2: enabled ripv2 routing, and then the network networkiphere command to specify which networks were directly connected to the router I was modifying. This lab was rather straightforward and I only had hiccups on small things that were not completely haltering. 
