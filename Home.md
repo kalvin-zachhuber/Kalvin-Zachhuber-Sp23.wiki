@@ -5,5 +5,5 @@ Midterm MindMap can be found on page two or [here](https://github.com/kalvin-zac
 
 Midterm Review can be found on page three or [here](https://github.com/kalvin-zachhuber/Kalvin-Zachhuber-Sp23/wiki/Midterm-Review)
 
-Tech Journals are on page four or [here](https://github.com/kalvin-zachhuber/Kalvin-Zachhuber-Sp23/wiki/Tech-Journals:-Last-Updated-3-6-2023)
+Tech Journals are on page four or [here](https://github.com/kalvin-zachhuber/Kalvin-Zachhuber-Sp23/wiki/Tech-Journals:-Last-Updated-3-10-2023)
 
