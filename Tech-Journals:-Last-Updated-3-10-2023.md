@@ -1,4 +1,4 @@
-Tech Journals: Last Updated 3/31/2023
+Tech Journals: Last Updated 4/4/2023
 
 
 [Tech Journal #1]
@@ -84,3 +84,9 @@ In this lab we again used packet tracer to simulate a network. This lab focused 
 Kalvin Zachhuber Professor Ginter Net 150 3-31-2023 Lab 10.1 Tech Journal 
 
 In this lab we used packet tracer and a given packet tracer file to use rip v2 routing. I used the following commands to do the following things: router rip: allowed me to configure the rip area of things, version 2: enabled ripv2 routing, the show ip route command: which brought up the connected networks on the rip for each router, and then the network: networkiphere command to specify which networks were directly connected to the router I was modifying. This lab was rather straightforward and I only had hiccups on small things that were not completely haltering. 
+
+[Tech Journal #10.2] 
+
+Kalvin Zachhuber Professor Ginter Net 150 4-4-2023 Lab 10.2 Tech Journal 
+
+In this lab we used packet tracer to demonstrate how rip routing and static routing interact with one another and how a vlan interacts with a network linked by these routing types. We did not really use any commands but things to know: rip: insert all networks directly linked to that router. static: telling the routers the next hop to make and what network to take to reach that location. I got caught up a few times on small things in this lab like how to properly rip but figured them out with prof ginter help. I had another minor bump getting the test machine to ping pc's past pc1 but by adding some more rip I fixed it. 
