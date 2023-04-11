@@ -96,3 +96,9 @@ In this lab we used packet tracer to demonstrate how rip routing and static rout
 Kalvin Zachhuber Professor Ginter Net 150 4-11-2023 Lab 11.1 Tech Journal
 
 In this lab we used packet tracer to simulate a three floor building with PC's from three different divisions on each floor, and each computer needed to only be able to talk to those within its division. We first made three vlans to put each division on, and then configured the ports to only receive from certain vlans. Then, we made the GIG ports on the switch into TRUNK ports so they could receive / transmit data from multiple VLANS.
+
+[Tech Journal #11.2]
+
+Kalvin Zachhuber Professor Ginter Net 150 4-11-2023 Lab 11.2 Tech Journal 
+
+In this lab, we took our previous 11.1 packet tracer file and configured the router to allow for all of the VLANS to ping each other. We did this by removing the native encapsulation on fastethernet/0 for the router, and telling it the default ip address to go by. 
