@@ -1,4 +1,4 @@
-Tech Journals: Last Updated 4/4/2023
+Tech Journals: Last Updated 4/11/2023
 
 
 [Tech Journal #1]
@@ -90,3 +90,9 @@ In this lab we used packet tracer and a given packet tracer file to use rip v2 r
 Kalvin Zachhuber Professor Ginter Net 150 4-4-2023 Lab 10.2 Tech Journal 
 
 In this lab we used packet tracer to demonstrate how rip routing and static routing interact with one another and how a vlan interacts with a network linked by these routing types. We did not really use any commands but things to know: rip: insert all networks directly linked to that router. static: telling the routers the next hop to make and what network to take to reach that location. I got caught up a few times on small things in this lab like how to properly rip but figured them out with prof ginter help. I had another minor bump getting the test machine to ping pc's past pc1 but by adding some more rip I fixed it. 
+
+[Tech Journal #11.1]
+
+Kalvin Zachhuber Professor Ginter Net 150 4-11-2023 Lab 11.1 Tech Journal
+
+In this lab we used packet tracer to simulate a three floor building with PC's from three different divisions on each floor, and each computer needed to only be able to talk to those within its division. We first made three vlans to put each division on, and then configured the ports to only receive from certain vlans. Then, we made the GIG ports on the switch into TRUNK ports so they could receive / transmit data from multiple VLANS.
